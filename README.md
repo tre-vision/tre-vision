@@ -6,7 +6,7 @@
 <p>
     &emsp;I'm a senior at LSU studying <strong>Computer Science</strong> and
     <strong>Mathematics</strong> (May 2027). I build software for <strong>3D vision</strong>, and I'm
-    additionally interested in rendering with Gaussian splatting and machine learning in general.
+    additionally interested in rendering with Gaussian splatting and machine learning.
 </p>
 <h3 align="center">🔨 Languages and Frameworks</h3>
 <p align="center">
