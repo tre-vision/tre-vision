@@ -3,7 +3,6 @@
 </div>
 
 <br>
-I'm a senior at LSU studying Computer Science and Mathematics (May 2027). I build software for 3D vision, and I'm especially into rendering with Gaussian splatting and the machine learning behind it.
 <p>
     &emsp;I'm a senior at LSU studying <strong>Computer Science</strong> and
     <strong>Mathematics</strong> (May 2027). I build software for <strong>3D vision</strong>, and I'm
