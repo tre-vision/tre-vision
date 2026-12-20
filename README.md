@@ -3,12 +3,11 @@
 </div>
 
 <br>
-
+I'm a senior at LSU studying Computer Science and Mathematics (May 2027). I build software for 3D vision, and I'm especially into rendering with Gaussian splatting and the machine learning behind it.
 <p>
-    &emsp;I'm Tre', a senior at LSU earning a dual B.S. in <strong>Computer Science</strong> and
-    <strong>Mathematics</strong> (May 2027). I build software for <strong>3D vision</strong>, with
-    rendering (especially Gaussian splatting) and machine learning alongside it. I'm looking for
-    new grad software engineering roles.
+    &emsp;I'm a senior at LSU studying <strong>Computer Science</strong> and
+    <strong>Mathematics</strong> (May 2027). I build software for <strong>3D vision</strong>, and I'm
+    additionally interested in rendering with Gaussian splatting and machine learning in general.
 </p>
 <h3 align="center">🔨 Languages and Frameworks</h3>
 <p align="center">
